@@ -1,0 +1,5 @@
+{
+  "name": "Automated VAPT Dashboard",
+  "description": "A vulnerability assessment and penetration testing dashboard with header analysis, clickjacking detection, and payload generation.",
+  "requestFramePermissions": []
+}
